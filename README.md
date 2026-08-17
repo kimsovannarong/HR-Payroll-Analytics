@@ -1,4 +1,4 @@
-# Week 3: HR & Payroll Analytics
+# SQL Challenge 03: HR & Payroll Analytics
 
 ## 📌 Overview
 This project explores enterprise workforce analytics, compensation management, departmental budgets, organizational structure, and employee performance tracking.
